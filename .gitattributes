@@ -1,0 +1,10 @@
+* text=auto
+*.md text eol=lf
+*.asc -text
+*.SLDASM binary
+*.SLDPRT binary
+*.STL binary
+*.jpg binary
+*.png binary
+*.pdf binary
+*.zip binary

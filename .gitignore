@@ -1,0 +1,14 @@
+# LTspice simulation outputs
+*.raw
+*.log
+*.op.raw
+*.net
+
+# SOLIDWORKS lock files and editor backups
+~$*
+*.bak
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
