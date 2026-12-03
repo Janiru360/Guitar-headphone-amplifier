@@ -10,7 +10,7 @@ A battery-powered analog amplifier for practicing electric guitar through headph
 
 ## Circuit
 
-The NE5532P dual op-amp buffers the guitar signal and provides adjustable gain. A pair of 1N4148 diodes biases the complementary BD139/BD140 output stage, which supplies current to the headphones. The project presentation specifies a gain range of **21× to 31×**.
+The NE5532P dual op-amp buffers the guitar signal and provides adjustable gain. A pair of 1N4148 diodes biases the complementary BD139/BD140 output stage, which supplies current to the headphones. The project presentation specifies a gain range of **21× to 71×**.
 
 The [LTspice model](electronics/simulation/circuit_3.asc) captures an earlier design with generic op-amps and 2N3904/2N3906 output transistors. Open it in LTspice and select **Run** for a 5 ms transient simulation with a 1 kHz sine input and a 32 Ω load. For the built circuit, use the [PCB schematic](docs/images/pcb/schematic.png).
 
